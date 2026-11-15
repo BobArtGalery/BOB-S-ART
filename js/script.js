@@ -87,3 +87,43 @@ if(form){
   ok.textContent=`Merci ${p} ! Votre formulaire est valide. (Démonstration : aucune donnée n’est enregistrée.)`;ok.hidden=false;ok.scrollIntoView({block:'center'});
  });
 }
+
+// pop-up publicitaire : apparaît en bas à droite à l'ouverture de l'accueil
+const pub=$('#pub');
+if(pub){
+ const hide=()=>{pub.classList.remove('show');setTimeout(()=>pub.hidden=true,500)};
+ setTimeout(()=>{pub.hidden=false;requestAnimationFrame(()=>pub.classList.add('show'))},800);
+ $('.pub-x',pub).onclick=hide;
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&!pub.hidden&&!lb.classList.contains('open'))hide()});
+}
+
+// boutique fictive : choix de l'œuvre, image dynamique, contrôle des champs (aucune donnée enregistrée)
+const shop=$('#shop');
+if(shop){
+ const img=$('#shop-img'),cap=$('#shop-cap'),sum=$('#sum'),okb=$('#ok'),radios=$$('input[name=oeuvre]',shop);let tm;
+ const show=r=>{const d=r.dataset;clearTimeout(tm);img.classList.add('out');
+  tm=setTimeout(()=>{img.alt=`Print de ${d.t}, ${d.a}`;img.width=d.w;img.height=d.h;img.src=`images/${r.value}-800.jpg`},200);
+  $('strong',cap).textContent=d.t;$('span',cap).textContent=`${d.a} · print`;sum.textContent=d.t};
+ img.addEventListener('load',()=>img.classList.remove('out'));
+ radios.forEach(r=>r.addEventListener('change',()=>show(r)));
+ const pre=radios.find(r=>r.value===location.hash.slice(1));if(pre){pre.checked=true;show(pre)}
+ const nm=l=>v=>{v=v.trim();return v.length<2?`Veuillez saisir votre ${l} (2 caractères minimum).`:/^\p{L}[\p{L}\s'’-]*$/u.test(v)?'':`Le ${l} ne doit contenir que des lettres.`};
+ const rules={prenom:nm('prénom'),nom:nm('nom'),
+  mail:v=>{v=v.trim();return !v?'Veuillez saisir votre adresse e-mail.':/^[A-Za-z0-9._%+'-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(v)?'':'Cette adresse e-mail n’est pas valide (exemple : nom@domaine.ch).'},
+  adresse:v=>v.trim().length<5?'Veuillez saisir votre adresse (rue et numéro).':'',
+  cp:v=>/^\d{4,5}$/.test(v.trim())?'':'Code postal invalide (4 ou 5 chiffres).',
+  ville:v=>v.trim().length<2?'Veuillez saisir votre ville.':''};
+ const fields=$$('input[type=text],input[type=email]',shop);
+ const check=el=>{const m=rules[el.name](el.value);$('#e-'+el.name).textContent=m;el.setAttribute('aria-invalid',m?'true':'false');return !m};
+ const pay=()=>{const c=$('input[name=pay]:checked',shop);$('#e-pay').textContent=c?'':'Choisissez un moyen de paiement.';return c};
+ fields.forEach(el=>{el.addEventListener('blur',()=>{if(el.value||el.getAttribute('aria-invalid'))check(el)});el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')check(el)})});
+ $$('input[name=pay]',shop).forEach(r=>r.addEventListener('change',pay));
+ shop.addEventListener('submit',e=>{
+  e.preventDefault();okb.hidden=true;
+  const bad=fields.filter(el=>!check(el)),c=pay();
+  if(bad.length||!c){(bad[0]||$('input[name=pay]',shop)).focus();return}
+  const d=$('input[name=oeuvre]:checked',shop).dataset,p=$('#s-prenom').value.trim();
+  fields.forEach(el=>{el.value='';el.removeAttribute('aria-invalid')});c.checked=false;
+  okb.textContent=`Merci ${p} ! Commande fictive validée : 1 print « ${d.t} » (${d.a}), 35 €, paiement par ${c.dataset.l}. Démonstration : rien n’est enregistré et aucun paiement n’a lieu.`;okb.hidden=false;okb.scrollIntoView({block:'center'});
+ });
+}
