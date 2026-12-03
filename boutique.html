@@ -1,48 +1,324 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Boutique – Bob’Art, galerie d’art éphémère · Genève</title>
-<meta name="description" content="Boutique Bob’Art : commandez un print de votre œuvre préférée, à 35 €. Boutique fictive : aucune donnée n’est enregistrée.">
-<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Bob’Art"><meta property="og:title" content="Boutique – Bob’Art, galerie d’art éphémère · Genève"><meta property="og:description" content="Commandez un print de votre œuvre préférée à la galerie Bob’Art, Genève (boutique fictive)."><meta name="theme-color" content="#e6dbc5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kameron:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Kameron:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="css/style.css"></head><body>
-<a class="skip" href="#main">Aller au contenu</a>
-<header><div class="bar"><a class="logo" href="index.html" aria-label="Bob’Art – accueil"><img src="images/logo.svg" alt="Bob’Art, galerie d’art · Genève" width="698" height="639"></a>
-<button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-<nav><ul>
-<li><a href="index.html">Accueil</a></li><li><a href="index.html#presentation">Présentation</a></li>
-<li><a href="oeuvres.html">Œuvres</a></li><li><a href="artistes.html">Artistes</a></li><li><a href="boutique.html" aria-current="page">Boutique</a></li><li><a href="contact.html">Contact</a></li><li><a href="inscription.html" class="cta">Inscription</a></li>
-</ul></nav></div></header>
-<main id="main">
-<div class="wrap"><h1 class="title">Boutique</h1>
-<p class="lead rv">Rapportez chez vous un print de votre œuvre préférée, au prix de 35&nbsp;€. Choisissez l’œuvre dans la liste : son image s’affiche en grand. Remplissez ensuite vos coordonnées et cliquez sur « Acheter ».</p>
-<form class="shop" id="shop" novalidate>
-<div class="shop-grid">
-<figure class="shop-view rv"><div class="shop-img"><img id="shop-img" src="images/la-jeune-fille-a-la-perle-800.jpg" alt="Print de La Jeune Fille à la perle, Johannes Vermeer" width="800" height="948"></div>
-<figcaption id="shop-cap"><strong>La Jeune Fille à la perle</strong><span>Johannes Vermeer · print</span></figcaption></figure>
-<div class="shop-side rv">
-<fieldset><legend>1. Choisissez votre œuvre</legend><div class="choices">
-<label class="choice"><input type="radio" name="oeuvre" value="la-cene" data-t="La Cène" data-a="Léonard de Vinci" data-w="800" data-h="417"><span class="ck"><img src="images/thumb-la-cene.jpg" alt="" width="48" height="60"><span class="tx"><strong>La Cène</strong><small>Léonard de Vinci</small></span></span></label>
-<label class="choice"><input type="radio" name="oeuvre" value="les-noces-de-cana" data-t="Les Noces de Cana" data-a="Paul Véronèse" data-w="800" data-h="544"><span class="ck"><img src="images/thumb-les-noces-de-cana.jpg" alt="" width="48" height="60"><span class="tx"><strong>Les Noces de Cana</strong><small>Paul Véronèse</small></span></span></label>
-<label class="choice"><input type="radio" name="oeuvre" value="la-jeune-fille-a-la-perle" data-t="La Jeune Fille à la perle" data-a="Johannes Vermeer" data-w="800" data-h="948" checked><span class="ck"><img src="images/thumb-la-jeune-fille-a-la-perle.jpg" alt="" width="48" height="60"><span class="tx"><strong>La Jeune Fille à la perle</strong><small>Johannes Vermeer</small></span></span></label>
-<label class="choice"><input type="radio" name="oeuvre" value="la-nuit-etoilee" data-t="La Nuit étoilée" data-a="Vincent van Gogh" data-w="800" data-h="634"><span class="ck"><img src="images/thumb-la-nuit-etoilee.jpg" alt="" width="48" height="60"><span class="tx"><strong>La Nuit étoilée</strong><small>Vincent van Gogh</small></span></span></label>
-<label class="choice"><input type="radio" name="oeuvre" value="louis-xiv" data-t="Louis XIV en costume de sacre" data-a="Hyacinthe Rigaud" data-w="800" data-h="1161"><span class="ck"><img src="images/thumb-louis-xiv.jpg" alt="" width="48" height="60"><span class="tx"><strong>Louis XIV en costume de sacre</strong><small>Hyacinthe Rigaud</small></span></span></label>
-<label class="choice"><input type="radio" name="oeuvre" value="le-cri" data-t="Le Cri" data-a="Edvard Munch" data-w="800" data-h="1012"><span class="ck"><img src="images/thumb-le-cri.jpg" alt="" width="48" height="60"><span class="tx"><strong>Le Cri</strong><small>Edvard Munch</small></span></span></label>
-<label class="choice"><input type="radio" name="oeuvre" value="le-sacre-de-napoleon" data-t="Le Sacre de Napoléon" data-a="Jacques-Louis David" data-w="800" data-h="503"><span class="ck"><img src="images/thumb-le-sacre-de-napoleon.jpg" alt="" width="48" height="60"><span class="tx"><strong>Le Sacre de Napoléon</strong><small>Jacques-Louis David</small></span></span></label>
-<label class="choice"><input type="radio" name="oeuvre" value="la-grande-vague" data-t="La Grande Vague de Kanagawa" data-a="Hokusai" data-w="800" data-h="538"><span class="ck"><img src="images/thumb-la-grande-vague.jpg" alt="" width="48" height="60"><span class="tx"><strong>La Grande Vague de Kanagawa</strong><small>Hokusai</small></span></span></label>
-</div></fieldset>
-<fieldset><legend>2. Vos coordonnées</legend>
-<div class="row"><div class="field"><label for="s-prenom">Prénom</label><input type="text" id="s-prenom" name="prenom" autocomplete="given-name" required aria-describedby="e-prenom"><span class="err" id="e-prenom"></span></div>
-<div class="field"><label for="s-nom">Nom</label><input type="text" id="s-nom" name="nom" autocomplete="family-name" required aria-describedby="e-nom"><span class="err" id="e-nom"></span></div></div>
-<div class="field"><label for="s-mail">Adresse e-mail</label><input type="email" id="s-mail" name="mail" autocomplete="email" inputmode="email" required aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
-<div class="field"><label for="s-adresse">Adresse de livraison</label><input type="text" id="s-adresse" name="adresse" autocomplete="address-line1" required aria-describedby="e-adresse"><span class="err" id="e-adresse"></span></div>
-<div class="row row3"><div class="field"><label for="s-cp">Code postal</label><input type="text" id="s-cp" name="cp" autocomplete="postal-code" inputmode="numeric" required aria-describedby="e-cp"><span class="err" id="e-cp"></span></div>
-<div class="field"><label for="s-ville">Ville</label><input type="text" id="s-ville" name="ville" autocomplete="address-level2" required aria-describedby="e-ville"><span class="err" id="e-ville"></span></div></div>
-</fieldset>
-<fieldset><legend>3. Moyen de paiement</legend><div class="pays"><label class="choice"><input type="radio" name="pay" value="carte" data-l="carte bancaire"><span class="ck">Carte bancaire</span></label><label class="choice"><input type="radio" name="pay" value="paypal" data-l="PayPal"><span class="ck">PayPal</span></label><label class="choice"><input type="radio" name="pay" value="twint" data-l="TWINT"><span class="ck">TWINT</span></label></div><span class="err" id="e-pay"></span></fieldset>
-<div class="buy"><p>1 print · <span id="sum">La Jeune Fille à la perle</span> · 35&nbsp;€</p><button type="submit" class="btn">Acheter</button></div>
-<p class="note">Boutique fictive : vos données ne sont pas enregistrées et aucun paiement n’est réalisé.</p>
-</div></div>
-</form>
-<p class="ok" id="ok" role="status" hidden></p>
-</div>
-</main><footer>© Bob’Art – Galerie d’art éphémère · Genève · Décembre 2026</footer><script src="js/script.js"></script></body></html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Boutique – Bob’Art, galerie d’art éphémère · Genève</title>
+    <!-- Référencement (SEO) et partage sur les réseaux -->
+    <meta
+      name="description"
+      content="Boutique Bob’Art : commandez un print de votre œuvre préférée, à 35 €. Boutique fictive : aucune donnée n’est enregistrée.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Bob’Art">
+    <meta property="og:title" content="Boutique – Bob’Art, galerie d’art éphémère · Genève">
+    <meta
+      property="og:description"
+      content="Commandez un print de votre œuvre préférée à la galerie Bob’Art, Genève (boutique fictive).">
+    <meta name="theme-color" content="#e6dbc5">
+    <!-- Icônes de l’onglet et de l’écran d’accueil -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Police Kameron, chargée sans bloquer l’affichage -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kameron:wght@400;600;700&display=swap"
+      rel="stylesheet"
+      media="print">
+    <noscript
+      ><link
+        href="https://fonts.googleapis.com/css2?family=Kameron:wght@400;600;700&display=swap"
+        rel="stylesheet"></noscript>
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <!-- Lien d’évitement (navigation au clavier) -->
+    <a class="skip" href="#main">Aller au contenu</a>
+    <!-- En-tête : logo et menu de navigation -->
+    <header>
+      <div class="bar">
+        <a class="logo" href="index.html" aria-label="Bob’Art – accueil"
+          ><img src="images/logo.svg" alt="Bob’Art, galerie d’art · Genève" width="698" height="639"></a>
+        <button class="burger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#presentation">Présentation</a></li>
+            <li><a href="oeuvres.html">Œuvres</a></li>
+            <li><a href="artistes.html">Artistes</a></li>
+            <li><a href="boutique.html" aria-current="page">Boutique</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="inscription.html" class="cta">Inscription</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Contenu principal de la page -->
+    <main id="main">
+      <div class="wrap">
+        <h1 class="title">Boutique</h1>
+        <p class="lead rv">
+          Rapportez chez vous un print de votre œuvre préférée, au prix de 35&nbsp;€. Choisissez l’œuvre dans
+          la liste : son image s’affiche en grand. Remplissez ensuite vos coordonnées et cliquez sur « Acheter
+          ».
+        </p>
+        <!-- Formulaire de commande (fictif, aucune donnée enregistrée) -->
+        <form class="shop" id="shop" novalidate>
+          <div class="shop-grid">
+            <!-- Aperçu de l’œuvre choisie -->
+            <figure class="shop-view rv">
+              <div class="shop-img">
+                <img
+                  id="shop-img"
+                  src="images/la-jeune-fille-a-la-perle-800.jpg"
+                  alt="Print de La Jeune Fille à la perle, Johannes Vermeer"
+                  width="800"
+                  height="948">
+              </div>
+              <figcaption id="shop-cap">
+                <strong>La Jeune Fille à la perle</strong><span>Johannes Vermeer · print</span>
+              </figcaption>
+            </figure>
+            <div class="shop-side rv">
+              <!-- Étape 1 : choix de l’œuvre -->
+              <fieldset>
+                <legend>1. Choisissez votre œuvre</legend>
+                <div class="choices">
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="la-cene"
+                      data-t="La Cène"
+                      data-a="Léonard de Vinci"
+                      data-w="800"
+                      data-h="417"><span class="ck"
+                      ><img src="images/thumb-la-cene.jpg" alt="" width="48" height="60"><span class="tx"
+                        ><strong>La Cène</strong><small>Léonard de Vinci</small></span
+                      ></span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="les-noces-de-cana"
+                      data-t="Les Noces de Cana"
+                      data-a="Paul Véronèse"
+                      data-w="800"
+                      data-h="544"><span class="ck"
+                      ><img src="images/thumb-les-noces-de-cana.jpg" alt="" width="48" height="60"><span
+                        class="tx"
+                        ><strong>Les Noces de Cana</strong><small>Paul Véronèse</small></span
+                      ></span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="la-jeune-fille-a-la-perle"
+                      data-t="La Jeune Fille à la perle"
+                      data-a="Johannes Vermeer"
+                      data-w="800"
+                      data-h="948"
+                      checked><span class="ck"
+                      ><img
+                        src="images/thumb-la-jeune-fille-a-la-perle.jpg"
+                        alt=""
+                        width="48"
+                        height="60"><span class="tx"
+                        ><strong>La Jeune Fille à la perle</strong><small>Johannes Vermeer</small></span
+                      ></span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="la-nuit-etoilee"
+                      data-t="La Nuit étoilée"
+                      data-a="Vincent van Gogh"
+                      data-w="800"
+                      data-h="634"><span class="ck"
+                      ><img src="images/thumb-la-nuit-etoilee.jpg" alt="" width="48" height="60"><span
+                        class="tx"
+                        ><strong>La Nuit étoilée</strong><small>Vincent van Gogh</small></span
+                      ></span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="louis-xiv"
+                      data-t="Louis XIV en costume de sacre"
+                      data-a="Hyacinthe Rigaud"
+                      data-w="800"
+                      data-h="1161"><span class="ck"
+                      ><img src="images/thumb-louis-xiv.jpg" alt="" width="48" height="60"><span class="tx"
+                        ><strong>Louis XIV en costume de sacre</strong><small>Hyacinthe Rigaud</small></span
+                      ></span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="le-cri"
+                      data-t="Le Cri"
+                      data-a="Edvard Munch"
+                      data-w="800"
+                      data-h="1012"><span class="ck"
+                      ><img src="images/thumb-le-cri.jpg" alt="" width="48" height="60"><span class="tx"
+                        ><strong>Le Cri</strong><small>Edvard Munch</small></span
+                      ></span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="le-sacre-de-napoleon"
+                      data-t="Le Sacre de Napoléon"
+                      data-a="Jacques-Louis David"
+                      data-w="800"
+                      data-h="503"><span class="ck"
+                      ><img src="images/thumb-le-sacre-de-napoleon.jpg" alt="" width="48" height="60"><span
+                        class="tx"
+                        ><strong>Le Sacre de Napoléon</strong><small>Jacques-Louis David</small></span
+                      ></span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="oeuvre"
+                      value="la-grande-vague"
+                      data-t="La Grande Vague de Kanagawa"
+                      data-a="Hokusai"
+                      data-w="800"
+                      data-h="538"><span class="ck"
+                      ><img src="images/thumb-la-grande-vague.jpg" alt="" width="48" height="60"><span
+                        class="tx"
+                        ><strong>La Grande Vague de Kanagawa</strong><small>Hokusai</small></span
+                      ></span
+                    ></label
+                  >
+                </div>
+              </fieldset>
+              <!-- Étape 2 : coordonnées -->
+              <fieldset>
+                <legend>2. Vos coordonnées</legend>
+                <div class="row">
+                  <div class="field">
+                    <label for="s-prenom">Prénom</label
+                    ><input
+                      type="text"
+                      id="s-prenom"
+                      name="prenom"
+                      autocomplete="given-name"
+                      required
+                      aria-describedby="e-prenom"><span class="err" id="e-prenom"></span>
+                  </div>
+                  <div class="field">
+                    <label for="s-nom">Nom</label
+                    ><input
+                      type="text"
+                      id="s-nom"
+                      name="nom"
+                      autocomplete="family-name"
+                      required
+                      aria-describedby="e-nom"><span class="err" id="e-nom"></span>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="s-mail">Adresse e-mail</label
+                  ><input
+                    type="email"
+                    id="s-mail"
+                    name="mail"
+                    autocomplete="email"
+                    inputmode="email"
+                    required
+                    aria-describedby="e-mail"><span class="err" id="e-mail"></span>
+                </div>
+                <div class="field">
+                  <label for="s-adresse">Adresse de livraison</label
+                  ><input
+                    type="text"
+                    id="s-adresse"
+                    name="adresse"
+                    autocomplete="address-line1"
+                    required
+                    aria-describedby="e-adresse"><span class="err" id="e-adresse"></span>
+                </div>
+                <div class="row row3">
+                  <div class="field">
+                    <label for="s-cp">Code postal</label
+                    ><input
+                      type="text"
+                      id="s-cp"
+                      name="cp"
+                      autocomplete="postal-code"
+                      inputmode="numeric"
+                      required
+                      aria-describedby="e-cp"><span class="err" id="e-cp"></span>
+                  </div>
+                  <div class="field">
+                    <label for="s-ville">Ville</label
+                    ><input
+                      type="text"
+                      id="s-ville"
+                      name="ville"
+                      autocomplete="address-level2"
+                      required
+                      aria-describedby="e-ville"><span class="err" id="e-ville"></span>
+                  </div>
+                </div>
+              </fieldset>
+              <!-- Étape 3 : moyen de paiement -->
+              <fieldset>
+                <legend>3. Moyen de paiement</legend>
+                <div class="pays">
+                  <label class="choice"
+                    ><input type="radio" name="pay" value="carte" data-l="carte bancaire"><span class="ck"
+                      >Carte bancaire</span
+                    ></label
+                  ><label class="choice"
+                    ><input type="radio" name="pay" value="paypal" data-l="PayPal"><span class="ck"
+                      >PayPal</span
+                    ></label
+                  ><label class="choice"
+                    ><input type="radio" name="pay" value="twint" data-l="TWINT"><span class="ck"
+                      >TWINT</span
+                    ></label
+                  >
+                </div>
+                <span class="err" id="e-pay"></span>
+              </fieldset>
+              <!-- Récapitulatif et bouton d’achat -->
+              <div class="buy">
+                <p>1 print · <span id="sum">La Jeune Fille à la perle</span> · 35&nbsp;€</p>
+                <button type="submit" class="btn">Acheter</button>
+              </div>
+              <p class="note">
+                Boutique fictive : vos données ne sont pas enregistrées et aucun paiement n’est réalisé.
+              </p>
+            </div>
+          </div>
+        </form>
+        <p class="ok" id="ok" role="status" hidden></p>
+      </div>
+    </main>
+    <!-- Pied de page -->
+    <footer>© Bob’Art – Galerie d’art éphémère · Genève · Décembre 2026</footer>
+    <!-- Script : chargé à la toute fin de la page -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
