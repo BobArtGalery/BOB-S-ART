@@ -4,7 +4,6 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Boutique – Bob’Art, galerie d’art éphémère · Genève</title>
-    <!-- Référencement (SEO) et partage sur les réseaux -->
     <meta
       name="description"
       content="Boutique Bob’Art : commandez un print de votre œuvre préférée, à 35 €. Boutique fictive : aucune donnée n’est enregistrée.">
@@ -16,13 +15,11 @@
       property="og:description"
       content="Commandez un print de votre œuvre préférée à la galerie Bob’Art, Genève (boutique fictive).">
     <meta name="theme-color" content="#e6dbc5">
-    <!-- Icônes de l’onglet et de l’écran d’accueil -->
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Police Kameron, chargée sans bloquer l’affichage -->
     <link
       href="https://fonts.googleapis.com/css2?family=Kameron:wght@400;600;700&display=swap"
       rel="stylesheet"
@@ -31,13 +28,10 @@
       ><link
         href="https://fonts.googleapis.com/css2?family=Kameron:wght@400;600;700&display=swap"
         rel="stylesheet"></noscript>
-    <!-- Feuille de style -->
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-    <!-- Lien d’évitement (navigation au clavier) -->
     <a class="skip" href="#main">Aller au contenu</a>
-    <!-- En-tête : logo et menu de navigation -->
     <header>
       <div class="bar">
         <a class="logo" href="index.html" aria-label="Bob’Art – accueil"
@@ -58,7 +52,6 @@
         </nav>
       </div>
     </header>
-    <!-- Contenu principal de la page -->
     <main id="main">
       <div class="wrap">
         <h1 class="title">Boutique</h1>
@@ -67,10 +60,8 @@
           la liste : son image s’affiche en grand. Remplissez ensuite vos coordonnées et cliquez sur « Acheter
           ».
         </p>
-        <!-- Formulaire de commande (fictif, aucune donnée enregistrée) -->
         <form class="shop" id="shop" novalidate>
           <div class="shop-grid">
-            <!-- Aperçu de l’œuvre choisie -->
             <figure class="shop-view rv">
               <div class="shop-img">
                 <img
@@ -85,7 +76,6 @@
               </figcaption>
             </figure>
             <div class="shop-side rv">
-              <!-- Étape 1 : choix de l’œuvre -->
               <fieldset>
                 <legend>1. Choisissez votre œuvre</legend>
                 <div class="choices">
@@ -212,7 +202,6 @@
                   >
                 </div>
               </fieldset>
-              <!-- Étape 2 : coordonnées -->
               <fieldset>
                 <legend>2. Vos coordonnées</legend>
                 <div class="row">
@@ -282,7 +271,6 @@
                   </div>
                 </div>
               </fieldset>
-              <!-- Étape 3 : moyen de paiement -->
               <fieldset>
                 <legend>3. Moyen de paiement</legend>
                 <div class="pays">
@@ -302,7 +290,6 @@
                 </div>
                 <span class="err" id="e-pay"></span>
               </fieldset>
-              <!-- Récapitulatif et bouton d’achat -->
               <div class="buy">
                 <p>1 print · <span id="sum">La Jeune Fille à la perle</span> · 35&nbsp;€</p>
                 <button type="submit" class="btn">Acheter</button>
@@ -316,9 +303,7 @@
         <p class="ok" id="ok" role="status" hidden></p>
       </div>
     </main>
-    <!-- Pied de page -->
     <footer>© Bob’Art – Galerie d’art éphémère · Genève · Décembre 2026</footer>
-    <!-- Script : chargé à la toute fin de la page -->
     <script src="js/script.js"></script>
   </body>
 </html>

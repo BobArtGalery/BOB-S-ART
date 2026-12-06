@@ -20,7 +20,7 @@ Site en ligne : https://bobartgalery.github.io/BOB-S-ART/
 - `robots.txt`, `sitemap.xml` : référencement
 
 ## Règles de codage appliquées
-- HTML5 valide (validateur W3C : 0 erreur, 0 avertissement), code indenté et commenté
+- HTML5 valide (validateur W3C : 0 erreur, 0 avertissement), code indenté ; CSS et JavaScript commentés
 - Aucun style ni script écrit dans le corps des pages : tout le CSS est dans `css/` et tout le JavaScript dans `js/`
 - Le script est chargé à la toute fin de chaque page, juste avant `</body>`
 - Un seul `h1` par page, balises sémantiques (`header`, `nav`, `main`, `section`, `figure`, `footer`)
