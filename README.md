@@ -1,6 +1,6 @@
 # Bob’Art – galerie d’art éphémère (Genève)
 
-Site vitrine responsive (HTML / CSS / JavaScript, sans framework) réalisé dans le cadre du projet de publication Web – Université Côte d’Azur.
+Site vitrine responsive (HTML / CSS / JavaScript, sans framework) réalisé dans le cadre du projet de publication Web – Université Côte d’Azur, par JUGLARIS Emilien; SELLE Nathan; DULARY Aydan; Anass BEN KHALFA; Delauné Tristan
 
 Site en ligne : https://bobartgalery.github.io/BOB-S-ART/
 
